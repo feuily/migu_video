@@ -1,5 +1,5 @@
 // 更新时间
-const repoLinkUpdateTimestamp = 1796184182286
+const repoLinkUpdateTimestamp = 1796270507496
 // 回放
 const cntvNames = {
   "CCTV1综合": "cctv1",
